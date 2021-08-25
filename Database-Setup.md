@@ -1,4 +1,4 @@
-# PSQ!L Database Schema
+# PSQL Database Schema
 
 
 ## users
