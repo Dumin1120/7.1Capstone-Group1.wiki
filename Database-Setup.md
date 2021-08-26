@@ -1,8 +1,8 @@
 # PSQL Database Schema
 
 
-## users
+1. Users
 
-## Reviews
+2. Reviews
 
 
