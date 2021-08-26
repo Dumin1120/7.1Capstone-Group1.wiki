@@ -21,7 +21,7 @@
 * Adding favoriting functionality to service show page (1 day)
 * Building the favorites index page (1 day) // should be same component as index page
 
-4. Reviews 
+4. Reviews (6 days)
 * Reviews input (1 day)
 * Database schema (1 day)
 * Routes and backend logic (4 days)
