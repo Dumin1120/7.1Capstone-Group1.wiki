@@ -3,8 +3,6 @@
 
 ## users
 
-## cars
+## Reviews
 
-## car images
 
-## favorites
