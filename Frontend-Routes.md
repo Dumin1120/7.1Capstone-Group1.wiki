@@ -2,5 +2,7 @@
 
 | FE Route | Backend API |
 | --- | ----------- |
-| Header | Title |
 | Paragraph | Text |
+
+| /signup | POST /users |
+| /login | GET /users |
