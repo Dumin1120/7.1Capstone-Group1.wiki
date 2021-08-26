@@ -1,6 +1,6 @@
 # Team Members
 
-[Alexander La Rosa Perez](https://github.com/alexanderl96-hub "alexander's GitHub") --- Design Lead  
+[Alexander La Rosa Perez](https://github.com/alexanderl96-hub "Alexander's GitHub") --- Design Lead  
 [Du Min Chen](https://github.com/Dumin1120 "Du Min's GitHub") --- Technical Lead  
 [Hafiz Ali](https://github.com/mohsinali678 "Hafiz's GitHub") --- Technical Lead  
 [Ivan Castillo](https://github.com/IvanCastillo1986 "Ivan's GitHub") --- Design Lead  
