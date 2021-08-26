@@ -1,6 +1,6 @@
 # Frontend Routes
 
-| FE Route | backend API |
+| FE Route | Backend API |
 | --- | ----------- |
 | Header | Title |
 | Paragraph | Text |
