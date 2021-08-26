@@ -6,7 +6,7 @@
 * Database schema (1 day)
 * Routes and backend logic (4 days)
 
-2. Homeless app full CRUD (w/out map) (11 days)
+2. Homeless app full CRUD (11 days)
 * Search query checkbox form (2 days)
 * Database schema (1 day)
 * Backend routes and logic (2 days)
