@@ -1,3 +1,3 @@
-## Homeless Aplication
+## Homeless Application
 
-One stop info app for all homeless.
+One central platform for all homeless and HRA services.
