@@ -1,6 +1,6 @@
-###Timeline
+# Timeline
 
-##User authentication (7 days)
+# User authentication (7 days)
 * Signup Form (1 day)
 * Login Form (1 day)
 * Database schema (1 day)
