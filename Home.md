@@ -1,1 +1,3 @@
-Welcome to the 7.1Capstone-Group1 wiki!
+Homeless Aplication
+
+One stop info app for all homeless.
