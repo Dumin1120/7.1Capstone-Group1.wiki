@@ -1,2 +1,3 @@
 # Detailing the problem to fix
 
+This app will make it easier for a user to find resources to homeless shelters and HRA services. So we want to provide one central place serving the NY metropolitan area that gives the user everything they need to know, without having to search through lots of different websites and organizations. Basically a one stop spot in your pocket. It will include a map of where to find said services, and instructions on how to get the help they need.
