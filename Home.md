@@ -1,3 +1,3 @@
-## Homeless Application
+## Code Clearly App
 
-One central platform for all homeless and HRA services.
+A code quality analyzer. 
