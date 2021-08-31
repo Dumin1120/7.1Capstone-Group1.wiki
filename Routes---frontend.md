@@ -7,6 +7,6 @@
 | /login | GET /users |
 
 
-API's
+API
 
 code climate 
