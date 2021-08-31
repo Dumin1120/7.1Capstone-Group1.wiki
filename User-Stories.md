@@ -7,5 +7,7 @@ As a user, I can receive a response with information to help me obtain the help 
 - A map of services nearby
 - Contact details
 
-
-
+\/
+As a user, I can see a Home Page with a Code Input text-area and a Solution cli area for my code input response.
+As a user, I can paste or write my code into the Code Input text-area
+As a user, 
