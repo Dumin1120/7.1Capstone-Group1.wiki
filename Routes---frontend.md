@@ -2,6 +2,7 @@
 
 | FE Route | Backend API |
 | --- | ----------- |
+| / | INDEX |
 | /signup | POST /users |
 | /login | GET /users |
 
