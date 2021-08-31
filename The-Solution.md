@@ -1,3 +1,3 @@
 # Homeless App
 
-This application that will provide the user with a map of different services, information of the services provided. Everything will be in one spot, the app. No more having to read through newspaper classifieds, searching endlessly on different websites etc. 
+A web application that allows the user to input their code into an online IDE, and checks the quality of the code. The app is essentially a code quality analyzer. It will check for things such as churn, cognitive complexity, cyclomatic complexity, duplication, and maintainability. 
